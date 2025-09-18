@@ -1,0 +1,1 @@
+Contains the final models of each cryptocurrency alongsided their developed Flask APIs

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Input Display</title>
+  <script>
+    function refreshPage() {
+      setTimeout(function () {
+        location.reload();
+      }, 600000); // Refresh every 10 minutes (adjust as needed)(time in microseconds)
+    }
+  </script>
+</head>
+<body onload="refreshPage()">
+  <h1>Trade Bot</h1>
+  <h2>Cardona Price Estimator</h2>
+  <p>News: {{ news }}</p>
+  <p>Today's Price in USD: {{ price }}</p>
+      <p>Predicted Price: {{ output }}</p>
+</body>
+</html>

@@ -1,0 +1,47 @@
+2023-07-15 17:16:09 Current News is not reliable; news time: 2023-07-15 10:28:27
+2023-07-15 17:21:23 Current News is not reliable; news time: 2023-07-15 10:28:27
+2023-07-15 17:26:32 Entry:- 2023-07-15 17:26:32; Long; Amount: $100.0000; Entry_price: $0.72; Stoploos: 10%; Expected_price: $0.76
+2023-07-15 17:29:02 Current Price: $0.7224
+2023-07-15 17:31:32 Current Price: $0.7224
+2023-07-15 17:34:02 Current Price: $0.7224
+2023-07-15 17:36:33 Current Price: $0.7204
+2023-07-15 17:39:03 Current Price: $0.7204
+2023-07-15 17:41:33 Current Price: $0.7204
+2023-07-15 17:44:03 Current Price: $0.7204
+2023-07-15 17:46:34 Current Price: $0.7242
+2023-07-15 17:49:04 Current Price: $0.7242
+2023-07-15 17:51:34 Current Price: $0.7242
+2023-07-15 17:54:05 Current Price: $0.7242
+2023-07-15 17:56:35 Current Price: $0.7242
+2023-07-15 17:59:05 Current Price: $0.7261
+2023-07-15 18:01:35 Current Price: $0.7261
+2023-07-15 18:04:05 Current Price: $0.7261
+2023-07-15 18:06:35 Current Price: $0.7261
+2023-07-15 18:09:05 Current Price: $0.7276
+2023-07-15 18:11:35 Current Price: $0.7276
+2023-07-15 18:14:05 Current Price: $0.7276
+2023-07-15 18:16:36 Current Price: $0.7276
+2023-07-15 18:19:06 Current Price: $0.7276
+2023-07-15 18:21:36 Current Price: $0.7313
+2023-07-15 18:24:06 Current Price: $0.7313
+2023-07-15 18:26:36 Current Price: $0.7313
+2023-07-15 18:29:06 Current Price: $0.7313
+2023-07-15 18:31:36 Current Price: $0.7313
+2023-07-15 18:34:07 Current Price: $0.7253
+2023-07-15 18:36:37 Current Price: $0.7253
+2023-07-15 18:39:07 Current Price: $0.7253
+2023-07-15 18:41:37 Current Price: $0.7253
+2023-07-15 18:44:08 Current Price: $0.7243
+2023-07-15 18:46:38 Current Price: $0.7243
+2023-07-15 18:49:08 Current Price: $0.7243
+2023-07-15 18:51:38 Current Price: $0.7243
+2023-07-15 18:54:09 Current Price: $0.7269
+2023-07-15 18:56:39 Current Price: $0.7269
+2023-07-15 18:59:09 Current Price: $0.7269
+2023-07-15 19:01:40 Current Price: $0.7269
+2023-07-15 19:04:10 Current Price: $0.7269
+2023-07-15 19:06:40 Current Price: $0.7258
+2023-07-15 19:09:10 Current Price: $0.7258
+2023-07-15 19:11:40 Current Price: $0.7258
+2023-07-15 19:14:10 Current Price: $0.7258
+2023-07-15 19:16:40 Current Price: $0.7258

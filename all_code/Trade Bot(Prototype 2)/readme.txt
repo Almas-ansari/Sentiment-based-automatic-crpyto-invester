@@ -1,0 +1,1 @@
+Linear Regression model was developed in this folder to check it's accuracy against other models.

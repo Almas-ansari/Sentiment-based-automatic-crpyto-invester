@@ -1,0 +1,1 @@
+This is the API for trading website where crypto trades are executed in real time.

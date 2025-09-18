@@ -1,0 +1,63 @@
+2023-07-14 18:46:24 Entry:- 2023-07-14 18:46:24; Short; Amount: $100; Entry_price: $1990.34; Stoploos: 10%; Expected_price: $1981.934
+2023-07-14 18:47:15 1990.34
+2023-07-14 18:48:06 1990.34
+2023-07-14 18:48:57 1990.34
+2023-07-14 18:49:48 1990.34
+2023-07-14 18:57:36 Current News is not reliable; news time: 2023-07-14 10:45:23
+2023-07-14 18:58:25 Current News is not reliable; news time: 2023-07-14 10:45:23
+2023-07-14 18:59:16 Current News is not reliable; news time: 2023-07-14 10:45:23
+2023-07-14 19:00:05 Current News is not reliable; news time: 2023-07-14 10:45:23
+2023-07-14 19:00:54 Current News is not reliable; news time: 2023-07-14 10:45:23
+2023-07-14 19:01:44 Current News is not reliable; news time: 2023-07-14 10:45:23
+2023-07-14 19:02:35 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:03:23 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:04:12 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:05:03 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:05:53 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:06:43 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:07:33 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:08:22 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:09:17 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:10:12 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:11:00 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:11:51 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:12:41 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:13:29 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:14:17 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:15:07 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:15:55 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:16:44 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:17:34 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:18:23 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:19:12 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:20:01 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:20:50 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:21:42 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:22:31 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:23:21 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:24:15 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 19:25:05 Current News is not reliable; news time: 2023-07-14 12:34:20
+2023-07-14 21:23:38 Current News is not reliable; news time: 2023-07-14 14:00:20
+2023-07-14 21:41:42 Current News is not reliable; news time: 2023-07-14 14:00:20
+2023-07-14 21:55:32 
+2023-07-14 21:58:03 
+2023-07-14 22:00:33 
+2023-07-14 22:03:03 
+2023-07-14 22:06:46 Entry:- 2023-07-14 22:06:46; Short; Amount: $100.0000; Entry_price: $1994.29; Stoploos: 10%; Expected_price: $1985.93
+2023-07-14 22:09:16 Current Price: $1994.2900
+2023-07-14 22:11:46 Current Price: $1994.2900
+2023-07-14 22:14:16 Current Price: $1994.2900
+2023-07-14 22:16:46 Current Price: $1994.2900
+2023-07-14 22:19:16 Current Price: $1994.2900
+2023-07-14 22:21:46 Current Price: $1994.2900
+2023-07-14 22:24:16 Current Price: $1994.2900
+2023-07-14 22:26:46 Current Price: $1994.2900
+2023-07-14 22:29:16 Current Price: $1994.2900
+2023-07-14 22:31:46 Current Price: $1994.2900
+2023-07-14 22:34:16 Current Price: $1994.2900
+2023-07-14 22:36:46 Current Price: $1994.2900
+2023-07-14 22:39:16 Current Price: $1994.2900
+2023-07-14 22:44:06 Entry:- 2023-07-14 22:44:06; Short; Amount: $100.0000; Entry_price: $1988.64; Stoploos: 10%; Expected_price: $1979.96
+2023-07-14 22:46:37 Current Price: $1988.6400
+2023-07-14 22:49:07 Current Price: $1988.6400
+2023-07-14 22:51:37 Current Price: $1983.5500

@@ -1,0 +1,15 @@
+2023-07-13 20:23:54 Entry:- 2023-07-13 20:23:54; Long; Amount: $100; Entry_price: $30589; Stoploos: 10%; Expected_price: 30759.1
+2023-07-13 20:24:07 Entry:- 2023-07-13 20:24:07; Long; Amount: $100; Entry_price: $30588; Stoploos: 10%; Expected_price: 30758.1
+2023-07-13 20:24:43 Exit: 2023-07-13 20:24:43; Long; Amount: $100.0; Price: $30589; Loss: 0(0.0%)
+2023-07-13 20:24:57 Exit: 2023-07-13 20:24:57; Long; Amount: $100.0; Price: $30588; Loss: 0(0.0%)
+2023-07-13 20:25:31 Entry:- 2023-07-13 20:25:31; Long; Amount: $100.0; Entry_price: $30589; Stoploos: 10%; Expected_price: 30759.1
+2023-07-13 20:25:46 Entry:- 2023-07-13 20:25:46; Long; Amount: $100.0; Entry_price: $30588; Stoploos: 10%; Expected_price: 30758.1
+2023-07-13 20:26:20 Exit: 2023-07-13 20:26:20; Long; Amount: $100.0; Price: $30589; Loss: 0(0.0%)
+2023-07-13 20:26:36 Exit: 2023-07-13 20:26:36; Long; Amount: $100.0; Price: $30588; Loss: 0(0.0%)
+2023-07-13 20:27:09 Entry:- 2023-07-13 20:27:09; Long; Amount: $100.0; Entry_price: $30587; Stoploos: 10%; Expected_price: 30757.1
+2023-07-13 20:27:25 Entry:- 2023-07-13 20:27:25; Long; Amount: $100.0; Entry_price: $30588; Stoploos: 10%; Expected_price: 30758.1
+2023-07-13 20:38:05 Entry:- 2023-07-13 20:38:05; Long; Amount: $100; Entry_price: $30594; Stoploos: 10%; Expected_price: 30763.2
+2023-07-13 20:38:54 
+2023-07-13 20:39:43 
+2023-07-13 20:40:32 
+2023-07-13 20:41:22 

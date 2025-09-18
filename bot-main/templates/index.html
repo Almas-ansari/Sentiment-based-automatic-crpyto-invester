@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Input Display</title>
+  <script>
+    function refreshPage() {
+      setTimeout(function () {
+        location.reload();
+      }, 600000); // Refresh every 10 minutes (adjust as needed)
+    }
+  </script>
+</head>
+<body onload="refreshPage()">
+  <h1>Trade Bot</h1>
+  <h2>Bitcoin Price Estimator</h2>
+  <!--
+    <form action="/" method="POST">
+      <h3>Enter News Details In the Format : Title, Date</h3>
+      <input type="text" name="user_news" placeholder="Enter News" required>
+      <h3>Enter Price Details In the Format : Date, Open, High, Low, Close, Adj Close, Volume</h3>
+      <input type="text" name="user_price" placeholder="Enter Price Data" required>
+      <input type="submit" value="Submit">
+    </form>
+  -->
+      <p>Predicted Price: {{ output }}</p>
+</body>
+</html>

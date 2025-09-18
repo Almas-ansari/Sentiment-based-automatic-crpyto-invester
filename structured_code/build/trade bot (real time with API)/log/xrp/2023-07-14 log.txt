@@ -1,0 +1,75 @@
+2023-07-14 17:07:31 Current News is not reliable, news time is 2023-07-14 09:42:22
+2023-07-14 17:08:21 Current News is not reliable, news time is 2023-07-14 09:42:22
+2023-07-14 17:09:14 Current News is not reliable, news time is 2023-07-14 09:42:22
+2023-07-14 17:10:04 Current News is not reliable, news time is 2023-07-14 09:42:22
+2023-07-14 17:10:54 Current News is not reliable, news time is 2023-07-14 09:42:22
+2023-07-14 17:11:42 Current News is not reliable, news time is 2023-07-14 09:42:22
+2023-07-14 17:13:20 Current News is not reliable, news time is 2023-07-14 09:42:22
+2023-07-14 17:14:14 Current News is not reliable, news time is 2023-07-14 09:42:22
+2023-07-14 17:15:03 Current News is not reliable, news time is 2023-07-14 09:42:22
+2023-07-14 17:15:51 Current News is not reliable, news time is 2023-07-14 09:42:22
+2023-07-14 17:16:40 Current News is not reliable, news time is 2023-07-14 09:42:22
+2023-07-14 17:17:29 Current News is not reliable, news time is 2023-07-14 09:42:22
+2023-07-14 18:46:24 Entry:- 2023-07-14 18:46:24; Short; Amount: $100; Entry_price: $0.776015; Stoploos: 10%; Expected_price: $0.07760149999999999
+2023-07-14 18:47:15 Exit: 2023-07-14 18:47:15; Short; Amount: $100.0; Price: $0.776015; Loss: $0.0(0.0%)
+2023-07-14 18:48:06 Entry:- 2023-07-14 18:48:06; Short; Amount: $100.0; Entry_price: $0.776015; Stoploos: 10%; Expected_price: $0.07760149999999999
+2023-07-14 18:48:57 Exit: 2023-07-14 18:48:57; Short; Amount: $100.0; Price: $0.776015; Loss: $0.0(0.0%)
+2023-07-14 18:49:48 Entry:- 2023-07-14 18:49:48; Short; Amount: $100.0; Entry_price: $0.776015; Stoploos: 10%; Expected_price: $0.07760149999999999
+2023-07-14 18:57:35 Entry:- 2023-07-14 18:57:35; Short; Amount: $100.0000; Entry_price: $0.77; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 18:58:24 Exit: 2023-07-14 18:58:24; Short; Amount: $100.0000; Price: $0.77; Loss: $0.0(0.0%)
+2023-07-14 18:59:13 Entry:- 2023-07-14 18:59:13; Short; Amount: $100.0000; Entry_price: $0.77; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:00:01 Exit: 2023-07-14 19:00:01; Short; Amount: $100.0000; Price: $0.77; Loss: $0.0(0.0%)
+2023-07-14 19:00:49 Entry:- 2023-07-14 19:00:49; Short; Amount: $100.0000; Entry_price: $0.77; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:01:37 Exit: 2023-07-14 19:01:37; Short; Amount: $100.0000; Price: $0.77; Loss: $0.0(0.0%)
+2023-07-14 19:02:29 Entry:- 2023-07-14 19:02:29; Short; Amount: $100.0000; Entry_price: $0.77; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:03:18 Exit: 2023-07-14 19:03:18; Short; Amount: $100.0000; Price: $0.77; Loss: $0.0(0.0%)
+2023-07-14 19:04:09 Entry:- 2023-07-14 19:04:09; Short; Amount: $100.0000; Entry_price: $0.77; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:05:00 Exit: 2023-07-14 19:05:00; Short; Amount: $100.0000; Price: $0.77; Loss: $0.0(0.0%)
+2023-07-14 19:05:51 Entry:- 2023-07-14 19:05:51; Short; Amount: $100.0000; Entry_price: $0.77; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:06:42 Exit: 2023-07-14 19:06:42; Short; Amount: $100.0000; Price: $0.77; Loss: $0.0(0.0%)
+2023-07-14 19:07:32 Entry:- 2023-07-14 19:07:32; Short; Amount: $100.0000; Entry_price: $0.77; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:08:22 Exit: 2023-07-14 19:08:22; Short; Amount: $100.2229; Price: $0.78; Loss: $0.0017249999999999766(1.7249999999999765e-05%)
+2023-07-14 19:09:17 Entry:- 2023-07-14 19:09:17; Short; Amount: $100.2229; Entry_price: $0.78; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:10:12 Exit: 2023-07-14 19:10:12; Short; Amount: $100.2229; Price: $0.78; Loss: $0.0(0.0%)
+2023-07-14 19:11:01 Entry:- 2023-07-14 19:11:01; Short; Amount: $100.2229; Entry_price: $0.78; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:11:49 Exit: 2023-07-14 19:11:49; Short; Amount: $100.2229; Price: $0.78; Loss: $0.0(0.0%)
+2023-07-14 19:12:38 Entry:- 2023-07-14 19:12:38; Short; Amount: $100.2229; Entry_price: $0.78; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:13:26 Exit: 2023-07-14 19:13:26; Short; Amount: $100.2229; Price: $0.78; Loss: $0.0(0.0%)
+2023-07-14 19:14:15 Entry:- 2023-07-14 19:14:15; Short; Amount: $100.2229; Entry_price: $0.78; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:15:05 Exit: 2023-07-14 19:15:05; Short; Amount: $100.2229; Price: $0.78; Loss: $0.0(0.0%)
+2023-07-14 19:15:54 Entry:- 2023-07-14 19:15:54; Short; Amount: $100.2229; Entry_price: $0.78; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:16:44 Exit: 2023-07-14 19:16:44; Short; Amount: $100.2229; Price: $0.78; Loss: $0.0(0.0%)
+2023-07-14 19:17:34 Entry:- 2023-07-14 19:17:34; Short; Amount: $100.2229; Entry_price: $0.78; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:18:24 Exit: 2023-07-14 19:18:24; Short; Amount: $100.2735; Price: $0.78; Loss: $0.0003910000000000302(3.910000000000302e-06%)
+2023-07-14 19:19:13 Entry:- 2023-07-14 19:19:13; Short; Amount: $100.2735; Entry_price: $0.78; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:20:02 Exit: 2023-07-14 19:20:02; Short; Amount: $100.2735; Price: $0.78; Loss: $0.0(0.0%)
+2023-07-14 19:20:51 Entry:- 2023-07-14 19:20:51; Short; Amount: $100.2735; Entry_price: $0.78; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:21:41 Exit: 2023-07-14 19:21:41; Short; Amount: $100.2735; Price: $0.78; Loss: $0.0(0.0%)
+2023-07-14 19:22:31 Entry:- 2023-07-14 19:22:31; Short; Amount: $100.2735; Entry_price: $0.78; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:23:21 Exit: 2023-07-14 19:23:21; Short; Amount: $100.2735; Price: $0.78; Loss: $0.0(0.0%)
+2023-07-14 19:24:15 Entry:- 2023-07-14 19:24:15; Short; Amount: $100.2735; Entry_price: $0.78; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 19:25:05 Exit: 2023-07-14 19:25:05; Short; Amount: $100.2735; Price: $0.78; Loss: $0.0(0.0%)
+2023-07-14 21:07:13 Current News is not reliable; news time: 2023-07-14 13:44:00
+2023-07-14 21:41:42 Current News is not reliable; news time: 2023-07-14 13:44:00
+2023-07-14 21:55:32 
+2023-07-14 21:58:03 
+2023-07-14 22:00:33 
+2023-07-14 22:03:03 
+2023-07-14 22:06:45 Entry:- 2023-07-14 22:06:45; Short; Amount: $100.0000; Entry_price: $0.75; Stoploos: 10%; Expected_price: $0.08
+2023-07-14 22:09:15 Current Price: $0.7514
+2023-07-14 22:11:45 Current Price: $0.7514
+2023-07-14 22:14:15 Current Price: $0.7514
+2023-07-14 22:16:45 Current Price: $0.7514
+2023-07-14 22:19:15 Current Price: $0.7514
+2023-07-14 22:21:45 Current Price: $0.7514
+2023-07-14 22:24:15 Current Price: $0.7514
+2023-07-14 22:26:45 Current Price: $0.7514
+2023-07-14 22:29:15 Current Price: $0.7514
+2023-07-14 22:31:45 Current Price: $0.7514
+2023-07-14 22:34:15 Current Price: $0.7514
+2023-07-14 22:36:45 Current Price: $0.7514
+2023-07-14 22:39:15 Current Price: $0.7514
+2023-07-14 22:44:06 Entry:- 2023-07-14 22:44:06; Short; Amount: $100.0000; Entry_price: $0.74; Stoploos: 10%; Expected_price: $0.07
+2023-07-14 22:46:37 Current Price: $0.7355
+2023-07-14 22:49:07 Current Price: $0.7355
+2023-07-14 22:51:37 Current Price: $0.7355

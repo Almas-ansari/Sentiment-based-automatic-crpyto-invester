@@ -1,0 +1,11 @@
+flask
+requests
+schedule
+time
+transformers
+yfinance
+numpy
+pickle
+keras
+pycoingecko
+datetime

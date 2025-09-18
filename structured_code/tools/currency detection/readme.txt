@@ -1,0 +1,1 @@
+Code regarding how to extract currency name from news usning BARD AI

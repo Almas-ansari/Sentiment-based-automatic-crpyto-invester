@@ -1,0 +1,9 @@
+2023-07-09 14:47:07 Entry:- 2023-07-09 14:47:07; Long; Amount: $100; Entry_price: $30303; Stoploos: 10%; Expected_price: 30497.4
+2023-07-09 14:47:37 
+Current balance: $0 ; Currency Held: 0.0033000033000033 ; Enter Price: $30303 ; Current Price: $30303, Expected_price: $30497.4.
+2023-07-09 14:48:07 
+Current balance: $0 ; Currency Held: 0.0033000033000033 ; Enter Price: $30303 ; Current Price: $30303, Expected_price: $30497.4.
+2023-07-09 14:48:37 
+Current balance: $0 ; Currency Held: 0.0033000033000033 ; Enter Price: $30303 ; Current Price: $30303, Expected_price: $30497.4.
+2023-07-09 14:49:07 
+Current balance: $0 ; Currency Held: 0.0033000033000033 ; Enter Price: $30303 ; Current Price: $30303, Expected_price: $30497.4.

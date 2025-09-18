@@ -1,0 +1,2 @@
+2023-07-09 15:08:49 Entry:- 2023-07-09 15:08:50; Long; Amount: $100; Entry_price: $30268; Stoploos: 10%; Expected_price: 30493.9
+2023-07-09 15:09:23 Exit: 2023-07-09 15:09:23; Long; Amount: $100.0; Price: $30268; Loss: 0(0.0%)

@@ -1,0 +1,1 @@
+Various techniques are tested to predict price of Ethereum. The techniques are a combination of multiple news from different sources and using different sentiment models to get sentiment of those news articles.

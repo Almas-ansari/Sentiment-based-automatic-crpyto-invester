@@ -1,0 +1,1 @@
+Prototype models to predict percent change in crypto prices using LSTM model on news as well as using ANN models on sentiment of news

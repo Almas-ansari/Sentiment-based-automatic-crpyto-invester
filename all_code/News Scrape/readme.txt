@@ -1,0 +1,1 @@
+This folder contains the scrapy spyder files used to scrape news data from Cointelegraph.com

@@ -1,0 +1,2 @@
+2023-08-02 23:27:21 Entry:- 2023-08-02 23:27:21; Long; Amount: $100.0000; Entry_price: $1833.82; Stoploos: 10%; Expected_price: $1919.71
+2023-08-02 23:29:00 Entry:- 2023-08-02 23:29:00; Long; Amount: $100.0000; Entry_price: $1830.34; Stoploos: 10%; Expected_price: $1949.59

@@ -1,0 +1,158 @@
+BITCOIN
+
+Entry:- 2023-08-08 16:43:50; Short; Entry_price: $29702.00; Stoploos: 10%; Expected_price: $29693.40
+Exit: 2023-08-09 02:39:25; Short; Price: $29667.00
+
+Entry:- 2023-08-09 02:41:55; Long; Entry_price: $29667.00; Stoploos: 10%; Expected_price: $29689.90
+Exit: 2023-08-09 03:11:56; Long; Price: $29693.00;
+
+Entry:- 2023-08-09 03:14:26; Short; Entry_price: $29693.00; Stoploos: 10%; Expected_price: $29692.50
+Exit: 2023-08-09 06:24:37; Short; Price: $29683.00;
+
+Entry:- 2023-08-09 06:27:07; Long; Entry_price: $29683.00; Stoploos: 10%; Expected_price: $29691.50
+Exit: 2023-08-09 06:57:08; Long; Price: $29712.00;
+
+Entry:- 2023-08-09 06:59:38; Short; Entry_price: $29712.00; Stoploos: 10%; Expected_price: $29694.40
+Exit: 2023-08-09 16:47:43; Short; Price: $29658.00;
+
+
+LTC
+
+Entry:- 2023-08-08 12:49:28; Short; Entry_price: $83.04; Stoploos: 10%; Expected_price: $82.79
+Exit: 2023-08-08 13:57:03; Short; Price: $82.78;
+
+Entry:- 2023-08-17 21:49:28; Long; Amount: $100.0000; Entry_price: $61.11; Stoploos: 10%; Expected_price: $62.44
+Exit: 2023-08-17 21:59:28; Long; Amount: $103.4201; Current Price: $63.20; Enter Price: $61.11; Profit: $3.42(0.0342%); Total Profit; $3.42
+
+Entry:- 2023-08-17 22:01:59; Short; Amount: $103.4201; Entry_price: $63.20; Stoploos: 10%; Expected_price: $62.65
+Exit: 2023-08-17 22:09:29; Short; Amount: $104.8110; Current Price: $62.35; Enter Price: $63.20; Profit: $1.39(0.0134%); Total Profit: $4.81
+
+Entry:- 2023-08-17 22:11:59; Long; Amount: $104.8110; Entry_price: $62.35; Stoploos: 10%; Expected_price: $62.56
+Exit: 2023-08-17 22:19:30; Long; Amount: $105.8028; Current Price: $62.94; Enter Price: $62.35; Profit: $0.99(0.0094%); Total Profit; $5.80
+
+SOL
+
+Entry:- 2023-08-08 12:49:29; Long; Entry_price: $23.37; Stoploos: 10%; Expected_price: $24.12
+Exit: 2023-08-08 17:41:55; Long; Price: $24.13;
+
+Entry:- 2023-08-08 17:44:25; Long; Entry_price: $24.13; Stoploos: 10%; Expected_price: $24.19
+Exit: 2023-08-08 18:26:59; Long; Price: $24.25;
+
+Entry:- 2023-08-08 18:29:29; Short; Entry_price: $24.25; Stoploos: 10%; Expected_price: $24.20
+Exit: 2023-08-08 22:19:41; Short; Price: $24.20;
+
+Entry:- 2023-08-08 22:22:11; Short; Entry_price: $24.20; Stoploos: 10%; Expected_price: $24.20
+Exit: 2023-08-08 22:44:43; Short; Price: $24.13;
+
+Entry:- 2023-08-08 22:47:14; Long; Entry_price: $24.13; Stoploos: 10%; Expected_price: $24.19
+Exit: 2023-08-08 23:39:47; Long; Price: $24.20;
+
+Entry:- 2023-08-08 23:42:17; Short; Entry_price: $24.20; Stoploos: 10%; Expected_price: $24.20
+Exit: 2023-08-10 05:16:46; Short; Price: $24.16;
+
+Entry:- 2023-08-10 05:19:16; Long; Entry_price: $24.16; Stoploos: 10%; Expected_price: $24.19
+Exit: 2023-08-10 05:36:48; Long; Price: $24.22;
+
+Exit: 2023-08-21 15:29:12; Long; Amount: $89.6478; Current Price: $20.87; Enter Price: $23.28; Loss: $10.352233676975942(0.10352233676975942%); Total Profit: $-10.352233676975942
+
+
+
+XRP
+
+Entry:- 2023-08-08 12:49:30; Long; Entry_price: $0.62; Stoploos: 10%; Expected_price: $0.65
+Exit: 2023-08-09 13:03:18; Long; Price: $0.65;
+
+Entry:- 2023-08-09 13:05:48; Long; Entry_price: $0.65;
+Exit: 2023-08-09 13:15:49; Long; Price: $0.65;
+
+Entry:- 2023-08-09 13:18:19; Short; Entry_price: $0.65; Stoploos: 10%; Expected_price: $0.65
+Exit: 2023-08-09 17:21:05; Short; Price: $0.65;
+
+Entry:- 2023-08-09 17:23:35; Long; Entry_price: $0.65; Stoploos: 10%; Expected_price: $0.65
+Exit: 2023-08-09 18:06:07; Long; Price: $0.65;
+
+Entry:- 2023-08-09 18:08:37; Short; Entry_price: $0.65; Stoploos: 10%; Expected_price: $0.65
+Exit: 2023-08-09 21:21:20; Short; Price: $0.64;
+
+Entry:- 2023-08-17 16:06:46; Long; Amount: $100.0000; Entry_price: $0.58; Stoploos: 10%; Expected_price: $0.59
+Exit: 2023-08-17 21:54:40; Long; Amount: $82.8699; Current Price: $0.48; Enter Price: $0.58; Loss: $17.13(0.17%); Total Profit: $-17.13
+
+Exit: 2023-08-23 16:24:55; Long; Amount: $101.4275; Current Price: $0.53; Enter Price: $0.52; Profit: $1.4274543858199706(0.014274543858199708%); Total Profit; $1.4274543858199706
+
+Exit: 2023-08-23 22:00:24; Short; Amount: $101.7888; Current Price: $0.53; Enter Price: $0.53; Profit: $0.36137842526613895(0.0035629251217475233%); Total Profit: $1.7888328110861096
+
+Exit: 2023-08-23 22:10:25; Long; Amount: $102.0949; Current Price: $0.53; Enter Price: $0.53; Profit: $0.3061079685568586(0.003007284395577818%); Total Profit; $2.094940779642968
+
+
+
+ETH
+
+Entry:- 2023-07-28 14:34:22; Short; Entry_price: $1880.93; Stoploos: 10%; Expected_price: $1870.09
+Exit: 2023-07-28 17:59:29; Short; Price: $1869.54;
+
+Entry:- 2023-08-02 14:55:26; Short; Entry_price: $1842.85; Stoploos: 10%; Expected_price: $1831
+Exit: 2023-08-02 17:05:32; Short; Price: $1827.35;
+
+Entry:- 2023-08-02 17:08:02; Long; Entry_price: $1827.35; Stoploos: 10%; Expected_price: $1830.26
+Exit: 2023-08-02 17:15:32; Long; Price: $1832.86;
+
+Entry:- 2023-08-17 11:23:28; Short; Amount: $100.0000; Entry_price: $1785.57; Stoploos: 10%; Expected_price: $1767.54
+Exit: 2023-08-17 15:41:09; Short; Amount: $101.8879; Current Price: $1751.86; Enter Price: $1785.57; Profit: $1.88(0.0188%); Total Profit: $1.88
+
+Polygon
+
+Entry:- 2023-08-10 14:47:47; Short; Entry_price: $0.69; Stoploos: 10%; Expected_price: $0.66
+Exit: 2023-08-15 19:13:09; Short; Current Price: $0.64; Enter Price: $0.69;
+
+Entry:- 2023-08-17 11:38:44; Short; Amount: $100.0000; Entry_price: $0.61; Stoploos: 10%; Expected_price: $0.58
+Exit: 2023-08-17 21:54:23; Short; Amount: $109.7805; Current Price: $0.55; Enter Price: $0.61; Profit: $9.780(0.0978%); Total Profit: $9.78
+
+Entry:- 2023-08-17 21:56:54; Long; Amount: $109.7805; Entry_price: $0.55; Stoploos: 10%; Expected_price: $0.57
+Exit: 2023-08-17 23:11:57; Long; Amount: $115.9344; Current Price: $0.58; Enter Price: $0.55; Profit: $6.15(0.0560%); Total Profit; $15.93
+
+Entry:- 2023-08-17 23:14:27; Short; Amount: $115.9344; Entry_price: $0.58; Stoploos: 10%; Expected_price: $0.58
+Exit: 2023-08-17 23:44:29; Short; Amount: $117.0619; Current Price: $0.58; Enter Price: $0.58; Profit: $1.12(0.0097%); Total Profit: $17.06
+
+Entry:- 2023-08-17 23:46:59; Short; Amount: $117.0619; Entry_price: $0.58; Stoploos: 10%; Expected_price: $0.58
+Exit: 2023-08-17 23:57:00; Short; Amount: $117.8414; Current Price: $0.57; Enter Price: $0.58; Profit: $0.78(0.0066%); Total Profit: $17.84
+
+Entry:- 2023-08-17 23:59:30; Long; Amount: $117.8414; Entry_price: $0.57; Stoploos: 10%; Expected_price: $0.57
+Exit: 2023-08-18 00:09:31; Long; Amount: $118.6444; Current Price: $0.58; Enter Price: $0.57; Profit: $0.80(0.0068%); Total Profit; $18.64
+
+Entry:- 2023-08-18 00:12:01; Short; Amount: $118.6444; Entry_price: $0.58; Stoploos: 10%; Expected_price: $0.58
+Exit: 2023-08-18 01:14:34; Short; Amount: $119.0869; Current Price: $0.57; Enter Price: $0.58; Profit: $0.44(0.0037%); Total Profit: $19.08
+
+Entry:- 2023-08-18 01:17:04; Long; Amount: $119.0869; Entry_price: $0.57; Stoploos: 10%; Expected_price: $0.58
+Exit: 2023-08-18 05:54:48; Long; Amount: $119.4877; Current Price: $0.58; Enter Price: $0.57; Profit: $0.40(0.0033%); Total Profit; $19.48
+
+Entry:- 2023-08-18 05:57:18; Short; Amount: $119.4877; Entry_price: $0.58; Stoploos: 10%; Expected_price: $0.58
+Exit: 2023-08-18 09:55:03; Short; Amount: $119.6350; Current Price: $0.57; Enter Price: $0.58; Profit: $0.14(0.0012%); Total Profit: $19.63
+
+Entry:- 2023-08-18 09:57:33; Long; Amount: $119.6350; Entry_price: $0.57; Stoploos: 10%; Expected_price: $0.58
+Exit: 2023-08-18 10:40:07; Long; Amount: $119.8216; Current Price: $0.58; Enter Price: $0.57; Profit: $0.186(0.0015%); Total Profit; $19.82
+
+Entry:- 2023-08-18 10:42:37; Short; Amount: $119.8216; Entry_price: $0.58; Stoploos: 10%; Expected_price: $0.58
+Exit: 2023-08-18 10:52:38; Short; Amount: $119.9825; Current Price: $0.57; Enter Price: $0.58; Profit: $0.16(0.0013%); Total Profit: $19.98
+
+Entry:- 2023-08-18 10:55:08; Long; Amount: $119.9825; Entry_price: $0.57; Stoploos: 10%; Expected_price: $0.58
+Exit: 2023-08-18 11:50:11; Long; Amount: $120.4080; Current Price: $0.58; Enter Price: $0.57; Profit: $0.42(0.0035%); Total Profit; $20.40
+
+Exit: 2023-08-19 20:27:07; Short; Amount: $123.6946; Current Price: $0.57; Enter Price: $0.58; Profit: $0.22598747429313448(0.0018303239308337324%); Total Profit: $23.694555243166022
+
+Exit: 2023-08-19 21:24:40; Long; Amount: $123.9802; Current Price: $0.58; Enter Price: $0.57; Profit: $0.2856204652157004(0.002309078719384301%); Total Profit; $23.980175708381722
+
+Exit: 2023-08-19 23:02:16; Short; Amount: $124.2421; Current Price: $0.57; Enter Price: $0.58; Profit: $0.2619264598056361(0.002112647915758104%); Total Profit: $24.24210216818736
+
+Exit: 2023-08-19 23:14:47; Long; Amount: $124.5160; Current Price: $0.58; Enter Price: $0.57; Profit: $0.2738511248856099(0.002204173304431825%); Total Profit; $24.515953293072968
+
+Exit: 2023-08-20 02:24:57; Short; Amount: $124.5951; Current Price: $0.58; Enter Price: $0.58; Profit: $0.0791702304171622(0.0006358239914111197%); Total Profit: $24.59512352349013
+
+Exit: 2023-08-20 04:55:05; Short; Amount: $124.6618; Current Price: $0.57; Enter Price: $0.58; Profit: $0.06670890467042057(0.0005354054218489845%); Total Profit: $24.66183242816055
+
+Exit: 2023-08-20 10:17:52; Long; Amount: $125.0257; Current Price: $0.58; Enter Price: $0.57; Profit: $0.36382295513307383(0.0029184791210472203%); Total Profit; $25.025655383293625
+
+
+BNB
+
+Exit: 2023-08-22 14:01:27; Long; Amount: $89.7354; Current Price: $206.84; Enter Price: $230.50; Loss: $10.264642082429503(0.10264642082429504%); Total Profit: $-10.264642082429503
+

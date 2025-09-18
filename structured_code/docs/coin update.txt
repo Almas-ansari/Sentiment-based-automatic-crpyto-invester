@@ -1,0 +1,10 @@
+	 Enter	   Expected	current
+
+BNB 	 242.33	   260.19	 242.92
+Bitcion  29031.00  29250.07      29215.00
+XRP	 0.62	    0.64 	 0.6197
+
+
+ETH:Current News is not reliable; news time: 2023-08-08 01:26:28
+
+LTC, ADA and SOL crashed due to no news/API call exhausted

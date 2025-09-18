@@ -1,0 +1,5 @@
+2023-07-08 19:23:58 Current News is not reliable, news time is 2023-07-08 10:36:32
+2023-07-08 19:24:43 Entry:- 2023-07-08 19:24:43; Amount: $100; Entry_price: $30222; Stoploos: 10%; Expected_price: 30519.0
+2023-07-08 19:25:24 Current balance: $0 ; Currency Held: 0.003308847859175435 ; Enter Price: $30222 ; Current Price: $30222, Expected_price: $30519.0.
+2023-07-08 19:26:04 Current balance: $0 ; Currency Held: 0.003308847859175435 ; Enter Price: $30222 ; Current Price: $30222, Expected_price: $30519.0.
+2023-07-08 19:26:45 Current balance: $0 ; Currency Held: 0.003308847859175435 ; Enter Price: $30222 ; Current Price: $30222, Expected_price: $30519.0.

@@ -1,0 +1,98 @@
+2023-07-14 17:07:31 Entry:- 2023-07-14 17:07:31; Long; Amount: $100; Entry_price: $31200; Stoploos: 10%; Expected_price: 31317.9
+2023-07-14 17:08:21 31200
+2023-07-14 17:09:14 31210
+2023-07-14 17:10:03 31210
+2023-07-14 17:10:52 31210
+2023-07-14 17:11:41 31210
+2023-07-14 17:13:19 31210
+2023-07-14 17:14:13 31210
+2023-07-14 17:15:02 31210
+2023-07-14 17:15:51 31210
+2023-07-14 17:16:39 31210
+2023-07-14 17:17:28 31210
+2023-07-14 18:19:18 Current News is not reliable, news time is 2023-07-14 10:45:00
+2023-07-14 18:20:09 Entry:- 2023-07-14 18:20:09; Long; Amount: $100; Entry_price: $31201; Stoploos: 10%; Expected_price: 31318.9
+2023-07-14 18:20:59 Exit: 2023-07-14 18:20:59; Long; Amount: $99.99679497452006; Price: $31200; Loss: 1(0.01%)
+2023-07-14 18:21:48 Entry:- 2023-07-14 18:21:48; Long; Amount: $99.99679497452006; Entry_price: $31200; Stoploos: 10%; Expected_price: 31317.9
+2023-07-14 18:22:39 Exit: 2023-07-14 18:22:39; Long; Amount: $99.99679497452006; Price: $31200; Loss: 0(0.0%)
+2023-07-14 18:25:15 Current News is not reliable, news time is 2023-07-14 10:45:00
+2023-07-14 18:26:04 Current News is not reliable, news time is 2023-07-14 10:45:00
+2023-07-14 18:26:53 Current News is not reliable, news time is 2023-07-14 10:45:00
+2023-07-14 18:27:42 Current News is not reliable, news time is 2023-07-14 10:45:00
+2023-07-14 18:28:30 Current News is not reliable, news time is 2023-07-14 10:45:00
+2023-07-14 18:29:47 Current News is not reliable, news time is 2023-07-14 12:09:04
+2023-07-14 18:30:37 Current News is not reliable, news time is 2023-07-14 12:09:04
+2023-07-14 18:31:27 Current News is not reliable, news time is 2023-07-14 12:09:04
+2023-07-14 18:32:16 Current News is not reliable, news time is 2023-07-14 12:09:04
+2023-07-14 18:33:05 Current News is not reliable, news time is 2023-07-14 12:09:04
+2023-07-14 18:35:49 Current News is not reliable; news time: 2023-07-14 10:45:00
+2023-07-14 18:36:39 Current News is not reliable; news time: 2023-07-14 10:45:00
+2023-07-14 18:37:28 Current News is not reliable; news time: 2023-07-14 10:45:00
+2023-07-14 18:38:17 Current News is not reliable; news time: 2023-07-14 10:45:00
+2023-07-14 18:39:07 Current News is not reliable; news time: 2023-07-14 10:45:00
+2023-07-14 18:46:23 Current News is not reliable; news time: 2023-07-14 10:45:00
+2023-07-14 18:47:13 Current News is not reliable; news time: 2023-07-14 10:45:00
+2023-07-14 18:48:03 Current News is not reliable; news time: 2023-07-14 10:45:00
+2023-07-14 18:48:53 Current News is not reliable; news time: 2023-07-14 10:45:00
+2023-07-14 18:49:43 Current News is not reliable; news time: 2023-07-14 10:45:00
+2023-07-14 18:57:36 Current News is not reliable; news time: 2023-07-14 12:20:52
+2023-07-14 18:58:25 Current News is not reliable; news time: 2023-07-14 12:20:52
+2023-07-14 18:59:16 Current News is not reliable; news time: 2023-07-14 12:20:52
+2023-07-14 19:00:05 Current News is not reliable; news time: 2023-07-14 12:20:52
+2023-07-14 19:00:55 Current News is not reliable; news time: 2023-07-14 12:20:52
+2023-07-14 19:01:44 Current News is not reliable; news time: 2023-07-14 12:20:52
+2023-07-14 19:02:34 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:03:23 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:04:12 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:05:04 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:05:54 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:06:44 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:07:33 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:08:22 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:09:16 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:10:06 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:10:54 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:11:42 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:12:30 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:13:19 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:14:07 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:14:56 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:15:45 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:16:33 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:17:22 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:18:16 Current News is not reliable; news time: 2023-07-14 12:46:47
+2023-07-14 19:19:05 Entry:- 2023-07-14 19:19:05; Long; Amount: $100.0000; Entry_price: $31213.00; Stoploos: 10%; Expected_price: $31327.30
+2023-07-14 19:19:53 Current Price: $31213.0000
+2023-07-14 19:20:41 Current Price: $31213.0000
+2023-07-14 19:21:29 Current Price: $31213.0000
+2023-07-14 19:22:17 Current Price: $31213.0000
+2023-07-14 19:23:06 Current Price: $31213.0000
+2023-07-14 19:23:54 Current Price: $31213.0000
+2023-07-14 19:24:42 Current Price: $31213.0000
+2023-07-14 19:25:30 Current Price: $31213.0000
+2023-07-14 21:23:38 Entry:- 2023-07-14 21:23:38; Long; Amount: $100.0000; Entry_price: $31307.00; Stoploos: 10%; Expected_price: $31415.00
+2023-07-14 21:24:38 Current Price: $31307.0000
+2023-07-14 21:25:38 Current Price: $31307.0000
+2023-07-14 21:26:38 Current Price: $31307.0000
+2023-07-14 21:27:38 Current Price: $31307.0000
+2023-07-14 21:41:40 Entry:- 2023-07-14 21:41:40; Long; Amount: $100.0000; Entry_price: $31289.00; Stoploos: 10%; Expected_price: $31399.70
+2023-07-14 21:42:40 Current Price: $31289.0000
+2023-07-14 21:43:40 Current Price: $31289.0000
+2023-07-14 21:55:33 Current News is not reliable; news time: 2023-07-14 15:35:05
+2023-07-14 22:00:39 Current News is not reliable; news time: 2023-07-14 15:35:05
+2023-07-14 22:06:45 Entry:- 2023-07-14 22:06:45; Long; Amount: $100.0000; Entry_price: $31174.00; Stoploos: 10%; Expected_price: $31297.30
+2023-07-14 22:09:15 Current Price: $31174.0000
+2023-07-14 22:11:45 Current Price: $31174.0000
+2023-07-14 22:14:15 Current Price: $31174.0000
+2023-07-14 22:16:45 Current Price: $31174.0000
+2023-07-14 22:19:15 Current Price: $31174.0000
+2023-07-14 22:21:45 Current Price: $31174.0000
+2023-07-14 22:24:15 Current Price: $31174.0000
+2023-07-14 22:26:45 Current Price: $31174.0000
+2023-07-14 22:29:15 Current Price: $31174.0000
+2023-07-14 22:31:45 Current Price: $31174.0000
+2023-07-14 22:34:15 Current Price: $31174.0000
+2023-07-14 22:36:45 Current Price: $31174.0000
+2023-07-14 22:39:15 Current Price: $31174.0000
+2023-07-14 22:44:06 Current News is not reliable; news time: 2023-07-14 15:40:38
+2023-07-14 22:49:14 Current News is not reliable; news time: 2023-07-14 15:40:38
